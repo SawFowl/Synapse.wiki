@@ -11,6 +11,7 @@ Command | Permission | Description
 /proxyinfo | synapse.command.proxyinfo | Displaying some information about the proxy server.
 /proxytell | synapse.command.tell | You can use this command to send a private message to someone. It is possible to send a message to the proxy server console.
 /proxybroadcast | synapse.command.broadcast | This command is used to create ads.
+/server | synapse.command.server.use <br> synapse.command.server.admin <br> synapse.commands.server.\*server* | Command to connect to a server registered on Velocity. The first permission is intended for players. The second permission is intended for administrators and provides full access to the command. The third permission is used as a filter for access to servers and is intended only for regular players.
 
 Additional permissions for commands:
 
