@@ -21,7 +21,7 @@ First, you need to create your collection of localizations. Please note that thi
 ```java
 @Plugin(
     id = "pluginid",
-    authors = {"Вы"},
+    authors = {"You"},
     dependencies = {
         @Dependency(id = "synapse")
     },
@@ -75,7 +75,7 @@ The configuration service also allows you to create virtual configs, which can t
 ```java
 @Plugin(
     id = "pluginid",
-    authors = {"Вы"},
+    authors = {"You"},
     dependencies = {
         @Dependency(id = "synapse")
     },
@@ -185,7 +185,7 @@ Example of a service registration listener registration:
 ```java
 @Plugin(
     id = "pluginid",
-    authors = {"Вы"},
+    authors = {"You"},
     dependencies = {
         @Dependency(id = "synapse")
     },
