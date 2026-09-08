@@ -243,7 +243,7 @@ void exampleCommandRegistration() {
         .setChilds(...) // An array of child commands, if you need them.
         .setExecutor((command, context) -> { // command is a reference to the object of the command you created and provides you with access to parsing the arguments specifically for this command and some other functions. Using your own command executor implementation gives you access to the default methods of its interface.
             Optional<Component> message = command.<Component>getArgument(context, "Message"); // Getting the entered argument. Before this stage, the availability of required arguments is checked, which gives you the opportunity to get them from Optional immediately.
-            if(!message.isPresent()) throw new CommandException("Нужно ввести сообщение"); // You can use such exceptions to interrupt the execution of a command and simultaneously send a message to the person who entered the command.
+            if(!message.isPresent()) throw new CommandException("You need to enter a message"); // You can use such exceptions to interrupt the execution of a command and simultaneously send a message to the person who entered the command.
 // An interrupted command execution will not trigger a cooldown, unlike a successful execution. This does not output a stack trace to the console.
             // Your code.
             return command.success(); // Always use this or return a number greater than 0 when the command is executed successfully. This affects the operation of cooldowns. 
