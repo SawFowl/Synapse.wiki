@@ -1,3 +1,17 @@
+### Gradle
+```gradle
+repositories {
+	mavenCentral()
+	...
+}
+
+dependencies {
+	...
+	implementation 'io.github.sawfowl:synapse-api:1.0.0'
+}
+```
+
+
 Основной класс для получения доступа к сервисам API - [sawfowl.synapse.api.Synapse](https://github.com/SawFowl/Synapse/blob/main/synapse-api/src/main/java/sawfowl/synapse/api/Synapse.java)
 
 ### Создание локализаций для вашего плагина.
