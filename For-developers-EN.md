@@ -142,7 +142,7 @@ void examplePagination() {
     Component component1 = Component.text("Some text").clickEvent(Callback.of(source -> {
         // Your code that will be executed if the player clicks on the message.
     }));
-    Component component2 = Component.text("Какой-то текст").clickEvent(Callback.of(source -> {
+    Component component2 = Component.text("Some text").clickEvent(Callback.of(source -> {
         // Your code that will be executed if the player clicks on the message.
     }));
     Pagination.builder(10)
