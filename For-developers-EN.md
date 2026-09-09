@@ -49,7 +49,7 @@ public class Main {
             // You will need to fill in your configuration.
             // The `addIfNotExist` method will add an object if the section does not exist.
             // The section is specified last; in this case, it is an array of strings: `"Config", "Path"`.
-            locale.addIfNotExist(Component.text("Какой-то текст"), "Комментарий", "Config", "Path");
+            locale.addIfNotExist(Component.text("Some text"), "Comment", "Config", "Path");
             // Getting an object. Use the method that is more convenient for you.
             // Please note that when using this approach to working with the configuration, you will perform object deserialization each time, which may slightly reduce the performance of your code.
             Component var1 = locale.getComponent("Config", "Path");
