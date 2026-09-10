@@ -60,7 +60,7 @@ public class Main {
             }
         }
         // Getting the localization config and necessary objects without serializable classes.
-        locales.getSimple(Locales.DEFAULT);
+        PluginLocale locale = locales.getSimple(Locales.DEFAULT);
         Component var1 = locale.getComponent("Config", "Path");
         // Some code of yours.
     }
