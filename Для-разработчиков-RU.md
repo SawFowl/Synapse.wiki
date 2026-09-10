@@ -60,7 +60,7 @@ public class Main {
             }
         }
         // Получение конфига локализации и необходимых объектов без сериализуемых классов.
-        locales.getSimple(Locales.DEFAULT);
+        PluginLocale locale = locales.getSimple(Locales.DEFAULT);
         Component var1 = locale.getComponent("Config", "Path");
         // Какой-то ваш код.
     }
