@@ -7,7 +7,7 @@ repositories {
 
 dependencies {
 	...
-	implementation 'io.github.sawfowl:synapse-api:1.0.0'
+	implementation 'io.github.sawfowl:synapse-api:1.1.0'
 }
 ```
 
